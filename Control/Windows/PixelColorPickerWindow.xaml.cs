@@ -46,7 +46,7 @@ namespace GeekDesk.Control.Windows
             {
                 SetProcessDPIAware();
             }
-            catch (Exception e) { }
+            catch (Exception) { }
             ColorPickerWindow_Init();
         }
 

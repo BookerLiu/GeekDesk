@@ -193,10 +193,10 @@ namespace GeekDesk.Control.Other
                             }
                             P4.Focus();
                         }
-                        catch (Exception ex) { }
+                        catch (Exception) { }
                     });
                 }
-                catch (Exception e2) { }
+                catch (Exception) { }
             }).Start();
         }
 

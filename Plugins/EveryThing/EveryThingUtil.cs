@@ -72,7 +72,7 @@ namespace GeekDesk.Plugins.EveryThing
                             exeProcess.CloseMainWindow();
                         }
                     }
-                } catch (Exception e)
+                } catch (Exception)
                 {
 
                 }
@@ -148,7 +148,7 @@ namespace GeekDesk.Plugins.EveryThing
                     EveryThing32.Everything_Exit();
                 }
             }
-            catch (Exception e) { }
+            catch (Exception) { }
             try
             {
                 if (GetService("Everything") != null)
@@ -163,7 +163,7 @@ namespace GeekDesk.Plugins.EveryThing
                     }
                 }
             }
-            catch (Exception e) { }
+            catch (Exception) { }
         }
 
 

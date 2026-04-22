@@ -145,7 +145,7 @@ namespace GeekDesk.Util
                 //SystemParameters.PrimaryScreenHeight;
 
                 return screenScalingFactor;
-            } catch (Exception e)
+            } catch (Exception)
             {
                 return 1;
             }

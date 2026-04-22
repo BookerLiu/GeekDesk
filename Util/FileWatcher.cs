@@ -158,7 +158,7 @@ namespace GeekDesk.Util
                     }
                 }
             }
-            catch (Exception e)
+            catch (Exception)
             {
                 //nothing
             }

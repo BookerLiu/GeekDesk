@@ -52,7 +52,7 @@ namespace GeekDesk.Control.Windows
 
         private void DataHandle(JObject jo)
         {
-            Title.Text = StringUtil.IsEmpty(jo["title"]) ? "" : jo["title"].ToString();
+            TitleTextBlock.Text = StringUtil.IsEmpty(jo["title"]) ? "" : jo["title"].ToString();
             SubTitle.Text = StringUtil.IsEmpty(jo["subTitle"]) ? "" : jo["subTitle"].ToString();
             MsgTitle.Text = StringUtil.IsEmpty(jo["msgTitle"]) ? "" : jo["msgTitle"].ToString();
             JArray ja = JArray.Parse(StringUtil.IsEmpty(jo["msg"]) ? "[]" : jo["msg"].ToString());

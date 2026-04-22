@@ -18,7 +18,6 @@ namespace GeekDesk
     /// </summary>
     public partial class App : Application
     {
-
         System.Threading.Mutex mutex;
 
         public App()
