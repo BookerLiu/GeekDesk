@@ -1,7 +1,6 @@
 ﻿using GeekDesk.Util;
 using Gma.System.MouseKeyHook;
 using ShowSeconds.Common;
-using GeekDesk.Util;
 using ShowSeconds.ViewModel;
 using System;
 using System.Collections.Generic;
@@ -67,7 +66,7 @@ namespace ShowSeconds
                 tProportion = Convert.ToDouble(settings["TProportion"]);
                 sleepTime = Convert.ToInt32(settings["DelayTime"]);
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 lProportion = 0.82;
                 tProportion = 0.03;
@@ -249,7 +248,7 @@ namespace ShowSeconds
                         }
                     }
                     }
-                    catch (Exception e1) { }
+                    catch (Exception) { }
                 }));
             }
            

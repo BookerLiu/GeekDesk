@@ -978,14 +978,13 @@ namespace GeekDesk
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
-        [Obsolete]
         private void BakDataFile(object sender, RoutedEventArgs e)
         {
             Thread t = new Thread(() =>
             {
                 CommonCode.BakAppData();
             });
-            t.ApartmentState = ApartmentState.STA;
+            t.SetApartmentState(ApartmentState.STA);
             t.Start();
         }
 

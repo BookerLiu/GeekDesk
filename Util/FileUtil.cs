@@ -57,7 +57,7 @@ namespace GeekDesk.Util
                     return shortcut.Arguments;
                 }
             }
-            catch (Exception e)
+            catch (Exception)
             {
                 //LogUtil.WriteErrorLog(e, "获取启动参数失败! filePath=" + filePath);
             }

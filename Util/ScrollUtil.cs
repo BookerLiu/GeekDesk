@@ -29,7 +29,7 @@ namespace GeekDesk.Util
                     isBottom = false;
                 }
                 return isBottom;
-            } catch (Exception e)
+            } catch (Exception)
             {
                 return false;
             }
@@ -42,7 +42,7 @@ namespace GeekDesk.Util
             {
                 return (int)view.VerticalOffset == 0;
             }
-            catch (Exception e)
+            catch (Exception)
             {
                 return false;
             }
@@ -64,7 +64,7 @@ namespace GeekDesk.Util
                 }
                 return null;
             }
-            catch (Exception e)
+            catch (Exception)
             {
                 return null;
             }

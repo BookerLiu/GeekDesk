@@ -49,7 +49,7 @@ namespace GeekDesk.Task
                         }
                     }
                 }
-                catch (Exception e1) { }
+                catch (Exception) { }
                 //ClearMemory();
             }));
         }

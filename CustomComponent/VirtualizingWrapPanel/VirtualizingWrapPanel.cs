@@ -148,9 +148,11 @@ namespace GeekDesk.CustomComponent.VirtualizingWrapPanel
 
         protected override Size CalculateExtent(Size availableSize)
         {
+#pragma warning disable CS0618
             double extentWidth = IsSpacingEnabled && SpacingMode != SpacingMode.None && !double.IsInfinity(GetWidth(availableSize))
                 ? GetWidth(availableSize)
                 : GetWidth(childSize) * itemsPerRowCount;
+#pragma warning restore CS0618
 
             if (ItemsOwner is IHierarchicalVirtualizationAndScrollInfo groupItem)
             {
@@ -177,7 +179,9 @@ namespace GeekDesk.CustomComponent.VirtualizingWrapPanel
             double totalItemsWidth = Math.Min(GetWidth(childSize) * itemsPerRowCount, finalWidth);
             double unusedWidth = finalWidth - totalItemsWidth;
 
+#pragma warning disable CS0618
             SpacingMode spacingMode = IsSpacingEnabled ? SpacingMode : SpacingMode.None;
+#pragma warning restore CS0618
 
             switch (spacingMode)
             {

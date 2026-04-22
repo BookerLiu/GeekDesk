@@ -184,7 +184,7 @@ namespace GeekDesk.Control.UserControls.Config
                     }
                 }
             }
-            catch (Exception ex) { }
+            catch (Exception) { }
         }
 
         /// <summary>

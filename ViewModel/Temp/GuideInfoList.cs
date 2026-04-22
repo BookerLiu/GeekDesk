@@ -51,10 +51,6 @@ namespace GeekDesk.Util
 
         public class GuideInfo
         {
-            private string title1;
-            private string title2;
-            private string guideText;
-
             public string Title1 { get; set; }
             public string Title2 { get; set; }
             public string GuideText { get; set; }

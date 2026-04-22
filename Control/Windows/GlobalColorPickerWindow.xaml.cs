@@ -140,7 +140,7 @@ namespace GeekDesk.Control.Windows
             
         }
 
-        public static void Show()
+        public new static void Show()
         {
             if (window == null || !window.Activate())
             {
